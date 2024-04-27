@@ -3,3 +3,4 @@
 * [[버전업 방법|how-to-update]]
 * [[삭제 방법|how-to-uninstall]]
 * [[옵션|how-to-use-option]]
+* [[개발자 페이지|contribute]]
