@@ -31,3 +31,8 @@
 
 # 6.7
 * 자체 영어 입력 모드 구현
+
+<img src="https://github.com/navilera/NavilIMEforMac/assets/4327207/f57fc2fc-471a-49d2-9ff2-20a5b0eb7765" width="480" />
+
+* 설정에서 한영 변환 단축키를 지정하면 자체 영어 입력 모드로 동작한다.
+
